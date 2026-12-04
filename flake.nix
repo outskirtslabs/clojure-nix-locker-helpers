@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-    clojure-nix-locker.url = "github:bevuta/clojure-nix-locker";
+    clojure-nix-locker.url = "github:Ramblurr/clojure-nix-locker/outskirtslabs";
     clojure-nix-locker.inputs.nixpkgs.follows = "nixpkgs";
   };
 
