@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796372828,
-        "narHash": "sha256-2bojMjF/+X40cVNv9aoKTp1IlYFao1MTSsETIc5QRz8=",
+        "lastModified": 1796406547,
+        "narHash": "sha256-GXSiVaYrjF7nhOSdtsaCACi4ddmoEsTf22boIOie3Bw=",
         "owner": "Ramblurr",
         "repo": "clojure-nix-locker",
-        "rev": "c443b9c226cf602cafda6ce2b3e65bef38761e2f",
+        "rev": "a5b46b0221c8c4d8db6989fb4847410feef56b4d",
         "type": "github"
       },
       "original": {
